@@ -471,6 +471,12 @@ section {
     aspect-ratio: 3 / 2;
 }
 
+/* Shows the whole image instead of cropping it, and leaves room for the dots */
+.carousel-contain .carousel-slide img {
+    object-fit: contain;
+    padding: 1rem 0 3.25rem;
+}
+
 .project-featured:hover .carousel-slide img {
     transform: none;
 }
